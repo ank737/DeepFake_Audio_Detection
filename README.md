@@ -540,29 +540,8 @@ Audio-Deepfake-Detection/
 │   ├── F11_random_subset_null.png
 │   └── F12_feature_group_analysis.png
 │
-├── configs/
-│   └── config.json
-│
-├── src/
-│   ├── preprocessing/
-│   ├── features/
-│   ├── augmentation/
-│   ├── feature_selection/
-│   ├── models/
-│   └── evaluation/
-│
-├── scripts/
-│
-├── results/
-│   ├── metrics/
-│   ├── predictions/
-│   └── tables/
-│
-├── checkpoints/
-│
-├── requirements.txt
-│
-└── LICENSE
+├── Code.ipynb
+|── Proposed_paper.pdf
 ```
 
 Dataset files are not included in this repository. Download them from their respective official sources and configure the dataset paths locally.
